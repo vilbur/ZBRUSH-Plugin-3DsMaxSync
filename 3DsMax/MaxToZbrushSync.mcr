@@ -1,4 +1,8 @@
-
+/*
+	File version: 0.01
+	Project version: 0.01
+*/
+filein( getFilenamePath(getSourceFileName()) + "/Lib/MaxToZbrushSync.ms" )	--"./Lib/MaxToZbrushSync.ms"
 /**
   *
   *
@@ -11,10 +15,17 @@ icon:	"Across:2|width:190|height:48"
 --icon:	"Groupbox:Nodes"
 --icon:	"control:checkbutton"
 (
-	--/* IMPORT ZBRUSH PLUGIN */
-	--filein @"C:\GoogleDrive\ProgramsData\CG\ZBrush\Plugins\INSTALLED\MaxZbrushSync\3DsMax\Lib\MaxToZbrushSync.ms" --"./../../../../../../../../../../../../../../../GoogleDrive/ProgramsData/CG/ZBrush/Plugins/INSTALLED/MaxZbrushSync/3DsMax/Lib/MaxToZbrushSync.ms"
-	--filein @"C:\GoogleDrive\ProgramsData\CG\ZBrush\Plugins\INSTALLED\MaxZbrushSync\3DsMax\MaxToZbrushSync.mcr"
-	(MaxToZbrushSync_v()).exportObjToZbrush()
+	/* IMPORT ZBRUSH PLUGIN */
+-- 	filein @"C:\GoogleDrive\ProgramsData\CG\ZBrush\Plugins\INSTALLED\MaxZbrushSync\3DsMax\Lib\MaxToZbrushSync.ms" --"./../../../../../../../../../../../../../../../GoogleDrive/ProgramsData/CG/ZBrush/Plugins/INSTALLED/MaxZbrushSync/3DsMax/Lib/MaxToZbrushSync.ms"
+
+	on execute do
+	(
+		--SEARCH FOR THIS		
+		--filein( getFilenamePath(getSourceFileName()) + "/../scripts/NodeExporter/NodeExporter/rollouts-ExportTo/rollout-ZBRUSH/Lib/MaxToZbrushSync.ms" )	--"./../scripts/NodeExporter/NodeExporter/rollouts-ExportTo/rollout-ZBRUSH/Lib/MaxToZbrushSync.ms"
+		--filein @"c:\Users\vilbur\AppData\Local\Autodesk\3dsMax\2023 - 64bit\ENU\scripts\NodeExporter\NodeExporter\rollouts-ExportTo\rollout-ZBRUSH\Lib\MaxToZbrushSync.ms"
+
+		(MaxToZbrushSync_v()).exportObjToZbrush()
+	)
 )
 
 /**
@@ -29,12 +40,15 @@ toolTip:	""
 --icon:	"control:checkbutton"
 (
 
-	--/* IMPORT ZBRUSH PLUGIN */
-	--filein @"C:\GoogleDrive\ProgramsData\CG\ZBrush\Plugins\INSTALLED\MaxZbrushSync\3DsMax\Lib\MaxToZbrushSync.ms" --"./../../../../../../../../../../../../../../../GoogleDrive/ProgramsData/CG/ZBrush/Plugins/INSTALLED/MaxZbrushSync/3DsMax/Lib/MaxToZbrushSync.ms"
-
-	undo "Import Zbrush" on
+	/* IMPORT ZBRUSH PLUGIN */
+	on execute do
 	(
+		--filein( getFilenamePath(getSourceFileName()) + "/../scripts/NodeExporter/NodeExporter/rollouts-ExportTo/rollout-ZBRUSH/Lib/MaxToZbrushSync.ms" )	--"./../scripts/NodeExporter/NodeExporter/rollouts-ExportTo/rollout-ZBRUSH/Lib/MaxToZbrushSync.ms"
+		--filein @"c:\Users\vilbur\AppData\Local\Autodesk\3dsMax\2023 - 64bit\ENU\scripts\NodeExporter\NodeExporter\rollouts-ExportTo\rollout-ZBRUSH\Lib\MaxToZbrushSync.ms"
+
 		(MaxToZbrushSync_v()).importObjToMax()
 	)
 
+
 )
+
