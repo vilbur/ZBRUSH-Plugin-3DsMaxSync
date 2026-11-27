@@ -30,8 +30,7 @@ writeImportScript()
 
 	$tools_count := $files_obj.length()
 
-	$header	:= "[If, 1,`n"
-	$new_document	:= "`n	[IKeyPress, 78,[IPress, Document:New Document]]"
+	$header	:= "[If, 1,`n" ; SCRIPT MUST BE WRAPPED INTO SOMETHING TO MAKE IT RUN -- prevent error with top level command	$new_document	:= "`n	[IKeyPress, 78,[IPress, Document:New Document]]"
 	$delete_subtools	:= "`n	[IKeyPress,'2',[IPress, Tool:SubTool:Del All]]"
 	$select_subtool_1	:= "`n	[SubToolSelect, 0]"
 	$restore_tools	:= "`n	[IPress, ""Tool:Restore Configuration""]"

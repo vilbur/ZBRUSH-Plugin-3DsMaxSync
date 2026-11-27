@@ -11,7 +11,7 @@ $filename := "MaxToZbrushSync.mcr"
 
 $MAX_VERSION := "2023"
 
-global $PATH_MAX_SCRIPT := "C:\\Users\\%username%\\AppData\\Local\\Autodesk\\3dsMax\\" $MAX_VERSION " - 64bit\\ENU\\scripts\\MAXSCRIPT-viltools3\\VilTools\\rollouts-Tools\\rollout-EXPORT\\rollouts-ExportTo\\rollout-ZBRUSH"
+global $PATH_MAX_SCRIPT := "G:\\CODE\\MAXSCRIPT\\SCRIPTS\\GIT\\NodeExporter\\NodeExporter\\rollouts-ExportTo\\rollout-ZBRUSH"
 
 /** CREATE HARDLINKS TOS ZBRUSH
  */
